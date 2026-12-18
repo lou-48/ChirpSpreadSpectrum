@@ -70,23 +70,36 @@ Par la suite on code chaque symbole en entier de 0 à 127 (MSB en premier)
 - Phase : φ(t) = 2π(−BW/2 · t + (BW/2T) · t²).
 - **Figure 3 :** début et fin du chirp (I et Q), vérification des fréquences instantanées.
 
+![debut_fin_chirp](pictures/chirp_start_end.png) 
+ 
 - **Figure 4 :** spectre (FFT) du chirp de base.
 
-![fft_chirp](pictures/fft_chirp.png) 
+![fft_chirp](pictures/spectre_chirp_base.png) 
 - **Figure 5 :** spectrogramme du chirp de base.
 
-![spec chirp](pictures/spectr_chirp.png) 
+![chirp de base](pictures/chirp_de_base.png) 
  
 #### 2.1.4 Modulateur CSS (décalage circulaire)
 - Principe : décalage circulaire de `s × (N/M)` échantillons (`sps = 50` échantillons par chip).
 - Transposition sur la sous-porteuse fk.
 - **Figure 6 :** signaux temporels pour différents symboles (s = 0, 32, 64, 127).
+
+![signaux temp](pictures/signaux_temp.png) 
+
 - **Figure 7 :** spectrogramme d'une sous-porteuse (visualisation du décalage circulaire).
+
+![decalage chirp ](pictures/decalage_chirp.png) 
+
  
 #### 2.1.5 Multiplexage fréquentiel (somme des 4 voies)
 - Somme des 4 sous-porteuses.
 - **Figure 8 :** spectre du signal multi-porteuse (4 bandes attendues).
+
+![fft_chirp](pictures/fft_chirp.png) 
+
 - **Figure 9 :** spectrogramme du signal multi-porteuse.
+
+ ![spect_chirp_](pictures/spectr_chirp.png) 
 - Commentaires : bandes occupées, recouvrement éventuel, puissance totale.
  
 ### 2.2 Canal de transmission
